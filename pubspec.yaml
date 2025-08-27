@@ -39,7 +39,7 @@ dependencies:
   equatable:
   url_launcher: ^6.0.6
   phone_state:
-  call_log: ^4.0.0
+  call_log: ^6.0.0
   permission_handler: ^11.0.1
 
 dev_dependencies:

@@ -1,0 +1,2 @@
+/home/premkumar.p@thinksynq.com/StudioProjects/flutter_dialer_app/android/app/.cxx/Debug/125k2m4z/armeabi-v7a/CMakeFiles/edit_cache.dir
+/home/premkumar.p@thinksynq.com/StudioProjects/flutter_dialer_app/android/app/.cxx/Debug/125k2m4z/armeabi-v7a/CMakeFiles/rebuild_cache.dir

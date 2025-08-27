@@ -1,0 +1,28 @@
+{
+  "buildFiles": [
+    "/home/premkumar.p@thinksynq.com/dev/flutter_linux_3.29.0-stable/flutter/packages/flutter_tools/gradle/src/main/groovy/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/home/premkumar.p@thinksynq.com/Android/Sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/home/premkumar.p@thinksynq.com/StudioProjects/flutter_dialer_app/android/app/.cxx/RelWithDebInfo/1k6o4b5d/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/home/premkumar.p@thinksynq.com/Android/Sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/home/premkumar.p@thinksynq.com/StudioProjects/flutter_dialer_app/android/app/.cxx/RelWithDebInfo/1k6o4b5d/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {},
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/home/premkumar.p@thinksynq.com/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/home/premkumar.p@thinksynq.com/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": []
+}
